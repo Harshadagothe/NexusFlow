@@ -1,0 +1,24 @@
+{
+  "evaluatedAt": "2026-12-10T11:45:41.515Z",
+  "datasetSize": 600,
+  "warmupSamples": 20,
+  "confusionMatrix": {
+    "tp": 83,
+    "fp": 0,
+    "tn": 497,
+    "fn": 0
+  },
+  "anomalyMetrics": {
+    "precision": 100,
+    "recall": 100,
+    "f1Score": 100,
+    "accuracy": 100
+  },
+  "ruleEngineLatency": {
+    "avgMs": 0.01,
+    "p50Ms": 0.007,
+    "p95Ms": 0.017,
+    "p99Ms": 0.05,
+    "throughputEvaluationsPerSec": 96046
+  }
+}
